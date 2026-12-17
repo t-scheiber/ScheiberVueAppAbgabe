@@ -17,7 +17,7 @@ The app has no bundler. `index.html` loads Vue and Bootstrap from `assets/`, a f
 
 ## Stack
 
-- Vue 3.5.45 (`vue.global.prod.js`) and Bootstrap 5.3.9, installed from npm and pinned exactly in `package.json`.
+- Vue 3.5.47 (`vue.global.prod.js`) and Bootstrap 5.3.9, installed from npm and pinned exactly in `package.json`.
 - Plain HTML, CSS and JavaScript in `index.html`, `style.css` and `script.js`.
 - Node.js scripts for config generation, the build, validation and tests. The `engines` field requires Node.js 22.23.2 or later.
 
