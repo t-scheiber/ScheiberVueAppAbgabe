@@ -1,6 +1,6 @@
 {
   "name": "vue-weather-app",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Weather App using Vue.js, OpenWeatherMap and Google Maps APIs",
   "scripts": {
     "generate-config": "node generate-config.js",
