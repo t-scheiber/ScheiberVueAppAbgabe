@@ -12,7 +12,7 @@ const path = require('path');
 function loadEnvFile() {
   const envVars = {};
   
-  // CI environments (e.g. Renovate validation) can use placeholder keys.
+  // CI environments can use placeholder keys.
   if (process.env.CI === 'true') {
     console.log('📦 Using placeholder API keys for CI');
     return {
